@@ -6,7 +6,7 @@
 
 ## Descripción
 
-Programa de consola en Python que calcula los ingresos totales, descuentos totales y el sueldo neto a recivir de un empleado. Para el calculo el usuario debe ingresar los datos personales, y datos contables del empleado. El programa valida que la cédula ecuatoriana sea valida , al igual que los datos ingresados sean deltipo correcto.
+Programa de consola en Python que calcula los ingresos totales, descuentos totales y el sueldo neto a recibir del empleado. Para el calculo el usuario debe ingresar los datos personales y datos contables. El programa verifica que la cédula ecuatoriana sea valida, al igual que los datos ingresados sean del tipo correcto.
 
 ### Funcionalidades
 
@@ -18,7 +18,7 @@ Programa de consola en Python que calcula los ingresos totales, descuentos total
 
 ## Ejecución
 
-Requiere Python 
+Python 3.14 debe estar instalado
 
 **macOS / Linux:**
 ```bash
@@ -39,9 +39,9 @@ py -m pip install pyinstaller
 py -m PyInstaller --onefile nomina.py
 ```
 
-## Captura del recibo
+## Capturas
 
-![Recibo generado](capturas/recibo.png)
+
 
 ## Mejoras de los colaboradores
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
