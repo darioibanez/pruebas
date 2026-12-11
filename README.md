@@ -41,7 +41,8 @@ py -m PyInstaller --onefile nomina.py
 
 ## Capturas
 
-
+<img width="618" height="221" alt="imagen" src="https://github.com/user-attachments/assets/514cdf76-5041-47e8-a4f5-53b41e1054cc" />
+<img width="886" height="373" alt="imagen" src="https://github.com/user-attachments/assets/958f23b0-0115-4610-9be7-ea0421996b84" />
 
 ## Mejoras de los colaboradores
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
