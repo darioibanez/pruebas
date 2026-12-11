@@ -59,3 +59,10 @@ py -m PyInstaller --onefile nomina.py
 | 1.3 | Corrige la validación de cédula (provincia 30, tercer dígito menor a 6), el IESS sobre el total de ingresos, el anticipo validado contra los ingresos y los límites de los rangos | [1ba46cc](https://github.com/darioibanez/nomina-python-ibanez/commit/1ba46cc) |
 | 1.4 | Recibo con detalle de ingresos y descuentos, y comentarios en el código | [3d5d2d3](https://github.com/darioibanez/nomina-python-ibanez/commit/3d5d2d3) |
 | 1.5 | Pausa al final para que la ventana del ejecutable no se cierre de inmediato | [d53fa6c](https://github.com/darioibanez/nomina-python-ibanez/commit/d53fa6c) |
+
+- Primera versión del programa con el ingreso de datos y la validación de la cédula. ([196028f](https://github.com/darioibanez/nomina-python-ibanez/commit/196028f))
+- Agregué funciones para validar el texto y los números. ([13a7542](https://github.com/darioibanez/nomina-python-ibanez/commit/13a7542))
+- Cambié el orden en que se piden los datos y agregué el título del rol de pagos. ([2957f72](https://github.com/darioibanez/nomina-python-ibanez/commit/2957f72))
+- Corregí la validación de la cédula, el cálculo del IESS y la validación del anticipo. ([1ba46cc](https://github.com/darioibanez/nomina-python-ibanez/commit/1ba46cc))
+- Agregué el detalle de ingresos y descuentos en el recibo. ([3d5d2d3](https://github.com/darioibanez/nomina-python-ibanez/commit/3d5d2d3))
+- Agregué una pausa al final para que no se cierre la ventana del ejecutable. ([d53fa6c](https://github.com/darioibanez/nomina-python-ibanez/commit/d53fa6c))
