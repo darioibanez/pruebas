@@ -51,3 +51,11 @@ py -m PyInstaller --onefile nomina.py
 | Nombre del compañero 2 | [@usuario2](https://github.com/usuario2) | Descripción de la mejora | [Ver commit](enlace) |
 | Nombre del compañero 3 | [@usuario3](https://github.com/usuario3) | Descripción de la mejora | [Ver commit](enlace) 
 
+| Versión | Cambios realizados | Commit |
+|---|---|---|
+| 1.0 | Versión inicial: ingreso de datos, validación de cédula, ciclos de validación y clase de cálculo | [196028f](https://github.com/darioibanez/nomina-python-ibanez/commit/196028f) |
+| 1.1 | Funciones para validar texto y números decimales; las horas extra se suman a los ingresos | [13a7542](https://github.com/darioibanez/nomina-python-ibanez/commit/13a7542) |
+| 1.2 | Reordena el ingreso de datos y agrega el encabezado ROL DE PAGOS al recibo | [2957f72](https://github.com/darioibanez/nomina-python-ibanez/commit/2957f72) |
+| 1.3 | Corrige la validación de cédula (provincia 30, tercer dígito menor a 6), el IESS sobre el total de ingresos, el anticipo validado contra los ingresos y los límites de los rangos | [1ba46cc](https://github.com/darioibanez/nomina-python-ibanez/commit/1ba46cc) |
+| 1.4 | Recibo con detalle de ingresos y descuentos, y comentarios en el código | [3d5d2d3](https://github.com/darioibanez/nomina-python-ibanez/commit/3d5d2d3) |
+| 1.5 | Pausa al final para que la ventana del ejecutable no se cierre de inmediato | [d53fa6c](https://github.com/darioibanez/nomina-python-ibanez/commit/d53fa6c) |
