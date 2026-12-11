@@ -1,4 +1,4 @@
-#Funcion para validar que solo se ingrese texto
+#Funcion para validar que solo se ingrese texto de
 def validar_texto(mensaje):
     while True:
             texto = (input(mensaje)).strip().title()             # Elimina espacios es blanco principio y al final, convierte el texto a Titulo
